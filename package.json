@@ -16,8 +16,8 @@
     "author": "Bitway Labs",
     "license": "MIT",
     "devDependencies": {
-        "@nomicfoundation/hardhat-ethers": "^3.0.5",
-        "hardhat": "^2.19.2"
+        "@nomicfoundation/hardhat-ethers": "^4.2.3",
+        "hardhat": "^3.25.0"
     },
     "dependencies": {
         "@openzeppelin/contracts": "5.4.0",
